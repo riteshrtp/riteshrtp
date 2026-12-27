@@ -4,7 +4,7 @@
 
 I build automation that turns complex business processes into reliable, measurable outcomes.
 
-I’m an enterprise automation professional with **8+ years of experience** across process automation, application development and enterprise data. I have delivered **11 end-to-end automation solutions**, with approximately **$1.2M in reported annual business savings**.
+I’m an enterprise automation professional with **8+ years of experience** across process automation, application development and enterprise data. I have delivered **30+ end-to-end automation solutions**, with approximately **$1.2M in reported annual business savings** for multiple projects.
 
 My core experience is in **Blue Prism and Microsoft Power Platform**, complemented by Python, SQL and Snowflake. I’m now extending that foundation into **AI engineering**, with a focus on practical RAG applications, document intelligence and intelligent workflow automation.
 
